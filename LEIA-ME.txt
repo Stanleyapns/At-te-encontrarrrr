@@ -1,0 +1,9 @@
+ATÉ TE ENCONTRAR — EDIÇÃO 07: FLORES DEPOIS DA NOITE
+Publique todos os arquivos na mesma pasta do GitHub Pages, mantendo assets/.
+Controles: WASD/setas, E ação, Shift correr, J diário. No celular use os botões na horizontal.
+No iPhone instalado na tela inicial, toque em Nova história, Continuar ou Ativar som. Se o som parar após suspender o app, toque em Restaurar som.
+Salvamento compatível com edição 06. Puzzles: toque Pedir pista uma vez para a pista, duas vezes para uma solução direta. Os códigos e respostas não mudaram. O guia privado não pertence ao repositório.
+Novidades: capa aprovada na abertura, retratos cinematográficos animados em Canvas, floresta do reencontro com transição gradual, nova música original sintetizada no prólogo e no final, detalhes de piso por região, menos vagalumes e ajuda nos enigmas.
+Testes: Chromium com recursos de imagem incorporados para teste, acesso controlado aos 21 enigmas e 49 locais de saque, primeiro combate com Lylo. Não testado em Safari físico ou partida completa. A arte de exploração e as animações ainda são programáticas; não são sprites artesanais quadro a quadro. O PvP online não está implementado.
+
+Edição 08 — Entre pétalas: menu e abertura em alta resolução, interface remodelada, mesmos mapas e regras da edição 07. Substitua todos os arquivos para evitar cache.
